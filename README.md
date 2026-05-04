@@ -8,6 +8,17 @@ This repo is designed for learning and discussion. Every example runs with:
 
 `cargo run --release --example <name>`
 
+## Goals / non-goals
+
+Goals:
+- show why stdout/logging can dominate runtime
+- show how contention and backpressure happen
+- show practical volume controls (sampling / rate limiting) and when to use counters instead
+
+Non-goals:
+- claiming “realistic HTTP benchmarking” (simulations are synthetic loops)
+- providing production-grade logging libraries (examples are intentionally small)
+
 ## Examples
 
 **Printing / stdout**
@@ -46,3 +57,7 @@ Terminals, log drivers, and pipes are frequently the bottleneck. Many examples d
 
 - `docs/LESSONS.md` for a short “implementation matrix” and what’s currently implemented.
 - `docs/incidents/` for incident-style writeups you can reuse for mentoring.
+
+## License
+
+MIT. See `LICENSE`.
