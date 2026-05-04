@@ -2,6 +2,9 @@
 name = "production-logging-lessons"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+repository = "https://github.com/Mwangi-Derrick/production-logging-lessons"
+description = "Runnable Rust examples showing how stdout/logging overhead can dominate hot paths."
 
 [dependencies]
 rayon = "1.8"
