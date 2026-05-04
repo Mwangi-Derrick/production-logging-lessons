@@ -1,4 +1,4 @@
-use production_logging_lessons::{env_usize, Span};
+use production_logging_lessons::{Span, env_usize};
 
 fn main() {
     let requests = env_usize("REQ", 5_000_000);

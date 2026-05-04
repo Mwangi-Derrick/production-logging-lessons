@@ -1,4 +1,4 @@
-use production_logging_lessons::{env_usize, TokenBucket, XorShift64};
+use production_logging_lessons::{TokenBucket, XorShift64, env_usize};
 use std::io::{BufWriter, Write};
 use std::time::Instant;
 

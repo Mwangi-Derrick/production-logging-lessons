@@ -1,4 +1,4 @@
-use production_logging_lessons::{env_usize, time_it, CountingSink};
+use production_logging_lessons::{CountingSink, env_usize, time_it};
 use std::io::{self, Write};
 
 fn main() {

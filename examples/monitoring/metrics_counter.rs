@@ -1,6 +1,6 @@
 use production_logging_lessons::{env_usize, time_it};
-use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::Arc;
+use std::sync::atomic::{AtomicU64, Ordering};
 use std::thread;
 
 fn main() {

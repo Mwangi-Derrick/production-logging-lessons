@@ -1,4 +1,4 @@
-use production_logging_lessons::{env_usize, time_it, CountingSink, XorShift64};
+use production_logging_lessons::{CountingSink, XorShift64, env_usize, time_it};
 use std::io::{BufWriter, Write};
 
 fn main() {
@@ -33,11 +33,7 @@ fn main() {
             for i in 0..requests {
                 if (rng.next_u64() as usize % sample_n) == 0 {
                     logged += 1;
-                    writeln!(
-                        out,
-                        "level=INFO msg=request_complete req_id={i} sampled=1"
-                    )
-                    .unwrap();
+                    writeln!(out, "level=INFO msg=request_complete req_id={i} sampled=1").unwrap();
                 }
             }
             logged

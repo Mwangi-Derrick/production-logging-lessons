@@ -1,4 +1,4 @@
-use production_logging_lessons::{env_usize, time_it, CountingSink, TokenBucket};
+use production_logging_lessons::{CountingSink, TokenBucket, env_usize, time_it};
 use std::io::{BufWriter, Write};
 
 fn main() {
