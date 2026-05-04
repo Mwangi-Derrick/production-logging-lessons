@@ -1,5 +1,5 @@
 [package]
-name = "experiment"
+name = "production-logging-lessons"
 version = "0.1.0"
 edition = "2024"
 
@@ -9,3 +9,59 @@ rayon = "1.8"
 [profile.release]
 opt-level = 3
 lto = true
+
+[[example]]
+name = "printing_scalar_stdout_naive"
+path = "examples/printing/scalar_stdout_naive.rs"
+
+[[example]]
+name = "printing_scalar_stdout_buffered"
+path = "examples/printing/scalar_stdout_buffered.rs"
+
+[[example]]
+name = "printing_parallel_stdout_naive"
+path = "examples/printing/parallel_stdout_naive.rs"
+
+[[example]]
+name = "printing_parallel_stdout_batched"
+path = "examples/printing/parallel_stdout_batched.rs"
+
+[[example]]
+name = "logging_sync"
+path = "examples/logging/sync.rs"
+
+[[example]]
+name = "logging_buffered"
+path = "examples/logging/buffered.rs"
+
+[[example]]
+name = "logging_sampled"
+path = "examples/logging/sampled.rs"
+
+[[example]]
+name = "logging_rate_limited"
+path = "examples/logging/rate_limited.rs"
+
+[[example]]
+name = "monitoring_metrics_counter"
+path = "examples/monitoring/metrics_counter.rs"
+
+[[example]]
+name = "monitoring_structured_jsonl"
+path = "examples/monitoring/structured_jsonl.rs"
+
+[[example]]
+name = "monitoring_spans_overhead"
+path = "examples/monitoring/spans_overhead.rs"
+
+[[example]]
+name = "sim_high_traffic"
+path = "examples/simulations/high_traffic.rs"
+
+[[example]]
+name = "sim_log_flood"
+path = "examples/simulations/log_flood.rs"
+
+[[example]]
+name = "sim_unbounded_buffer"
+path = "examples/simulations/unbounded_buffer.rs"
